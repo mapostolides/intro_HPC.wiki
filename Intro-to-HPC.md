@@ -96,7 +96,11 @@ echo "Hello, world!" >> output.txt
 
 ```
 
+* Why is the file "hello_world.727374.out" empty??
+
+##  Cleaning up a bit
 * My goodness! There are lots of log files being generated! That's hard to read. 
+* lets remove all the log files we've generated so far
 * Let's separate our scripts from our logs by creating a subdirectory "logs", and also specifying the paths for our output and error files in our SBATCH parameters.
 * Then, run the "hello_world2" script, list the files in your `logs`, and look at their contents
 
