@@ -34,7 +34,7 @@ You would of course replace `michael.apost` with your own username
 
 ## hello world script
 
-Below is a basic "hello world" script using SLURM:
+Below is a basic "hello world" script using SLURM. Generate this file and name it `hello_world.sh`
 
 ```
 #!/bin/bash
@@ -77,7 +77,7 @@ Hello, world!
 ## specifying input and output files
 
 * by default, output is written to the file you have specified in "--output=", but you can also write to files explicitly within your script
-* Let's modify the code of our SLURM script as follows:
+* Let's create a new script called `hello_world2.sh` as follows:
 
 ```
 #!/bin/bash
@@ -97,7 +97,8 @@ echo "Hello, world!" >> output.txt
 ```
 
 * My goodness! There are lots of log files being generated! That's hard to read. 
-* Let's separate our scripts from our logs by creating a subdirectory "logs", and also specifying the paths for our output and error files in our SBATCH parameters. This is for you to do! 
+* Let's separate our scripts from our logs by creating a subdirectory "logs", and also specifying the paths for our output and error files in our SBATCH parameters.
+* Then, run the "hello_world2" script, list the files in your `logs`, and look at their contents
 
 
 
