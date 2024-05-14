@@ -77,8 +77,10 @@ Hello, world!
 ## specifying input and output files
 
 * by default, output is written to the file you have specified in "--output=", but you can also write to files explicitly within your script
-* To prepare for the next script, create a file called “hello_world.txt” and put the following text into it:
-“””Greetings to all beings on this planet!”””
+* To prepare for the next script, create a file called `hello_world.txt`and put the following text into it:
+```
+Greetings to all beings on this planet!
+```
 * Now that we have generated the above txt file, Let's create a new script called `hello_world2.sh` as follows:
 
 ```
